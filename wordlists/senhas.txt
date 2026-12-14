@@ -1,0 +1,8 @@
+123456
+admin
+12345678
+password
+msfadmin
+root
+qwerty
+mudar123
