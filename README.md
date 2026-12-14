@@ -26,4 +26,5 @@ O primeiro teste foi mirando na porta 21 (FTP). Como o protocolo não tem bloque
 
 **Comando utilizado:**
 ```bash
+
 medusa -h 192.168.56.101 -U usuarios.txt -P senhas.txt -M ftp -t 4
